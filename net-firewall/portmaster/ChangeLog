@@ -1,0 +1,7 @@
+# ChangeLog for net-firewall/portmaster
+# Copyright 1999-2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+* portmaster-2.2.9 version
+        (28 Dec 2026) jaypeche <contact@pingwho.org>
+        + New ebuild based on RPM package
