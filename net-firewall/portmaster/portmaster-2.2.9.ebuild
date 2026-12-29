@@ -46,10 +46,6 @@ pkg_setup() {
 	fi
 }
 
-src_unpck() {
-	rpm_src_unpack ${A}
-}
-
 src_install() {
 	insopts -m0755
 	doins -r etc || die "doins failed !"
