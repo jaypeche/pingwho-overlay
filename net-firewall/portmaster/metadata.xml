@@ -2,6 +2,9 @@
 <!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
 
 <pkgmetadata>
+ <longdescription>
+Safing Portmaster is a free, open-source application firewall and network monitoring tool designed to protect user privacy on Windows and Linux.
+ </longdescription>
  <use>
   <flag name="ipv6"> ip6tables support </flag>
   <flag name="networkmanager"> networkmanager support </flag>
@@ -10,9 +13,6 @@
   <name>jaypeche</name>
   <email>contact@pingwho.org</email>
  </maintainer>
- <longdescription>
-Safing Portmaster is a free, open-source application firewall and network monitoring tool designed to protect user privacy on Windows and Linux.
- </longdescription>
  <upstream>
   <remote-id type="github">Safing/portmaster</remote-id>
  </upstream> 
